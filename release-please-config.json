@@ -1,0 +1,11 @@
+{
+  "packages": {
+    ".": {
+      "release-type": "python",
+      "package-name": "ha-http-client",
+      "extra-files": [
+        "ha_http_client/version.py"
+      ]
+    }
+  }
+}
